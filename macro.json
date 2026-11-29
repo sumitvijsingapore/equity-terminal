@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28 03:14 UTC",
+  "asOf": "2026-11-29 01:52 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
@@ -28,17 +28,17 @@
     "usdinr": {
       "label": "USD/INR",
       "unit": "\u20b9",
-      "current": 92.45,
-      "chg30d": -2.87,
-      "chg90d": -3.16,
-      "level1yPct": 42.6
+      "current": 92.99,
+      "chg30d": -2.33,
+      "chg90d": -2.6,
+      "level1yPct": 49.6
     },
     "dxy": {
       "label": "US Dollar Index",
       "unit": "",
       "current": 104.01,
       "chg30d": 1.78,
-      "chg90d": 4.33,
+      "chg90d": 4.32,
       "level1yPct": 96.2
     },
     "vix": {
@@ -52,18 +52,18 @@
     "gold": {
       "label": "Gold",
       "unit": "$/oz",
-      "current": 3668.5,
-      "chg30d": -9.46,
-      "chg90d": -19.02,
-      "level1yPct": 8.5
+      "current": 3639.6,
+      "chg30d": -10.17,
+      "chg90d": -19.65,
+      "level1yPct": 6.9
     },
     "copper": {
       "label": "Copper",
       "unit": "$/lb",
-      "current": 5.6,
-      "chg30d": -15.67,
-      "chg90d": -14.65,
-      "level1yPct": 26.7
+      "current": 5.52,
+      "chg30d": -16.93,
+      "chg90d": -15.93,
+      "level1yPct": 21.9
     }
   }
 }
