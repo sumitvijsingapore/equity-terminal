@@ -1842,14 +1842,14 @@
   },
   {
     "ticker": "FINEORG",
-    "nseHigh52": 5973.0,
+    "nseHigh52": 6020.0,
     "nseLow52": 3856.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "AETHER",
-    "nseHigh52": 1929.8,
+    "nseHigh52": 1945.0,
     "nseLow52": 800.45,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1940,14 +1940,14 @@
   },
   {
     "ticker": "UNOMINDA",
-    "nseHigh52": 1409.7,
+    "nseHigh52": 1446.3,
     "nseLow52": 994.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "SANSERA",
-    "nseHigh52": 5026.0,
+    "nseHigh52": 5130.0,
     "nseLow52": 1597.6,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1996,7 +1996,7 @@
   },
   {
     "ticker": "RATNAVEER",
-    "nseHigh52": 458.8,
+    "nseHigh52": 463.5,
     "nseLow52": 130.5,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2046,13 +2046,13 @@
   {
     "ticker": "CENTURYPLY",
     "nseHigh52": 859.0,
-    "nseLow52": 617.5,
+    "nseLow52": 617.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "GREENPANEL",
-    "nseHigh52": 252.0,
+    "nseHigh52": 250.0,
     "nseLow52": 116.07,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2192,7 +2192,7 @@
   },
   {
     "ticker": "PARAGMILK",
-    "nseHigh52": 351.0,
+    "nseHigh52": 353.0,
     "nseLow52": 177.84,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2227,7 +2227,7 @@
   },
   {
     "ticker": "NETWORK18",
-    "nseHigh52": 45.23,
+    "nseHigh52": 44.96,
     "nseLow52": 22.86,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2255,7 +2255,7 @@
   },
   {
     "ticker": "INOXWIND",
-    "nseHigh52": 133.8,
+    "nseHigh52": 133.77,
     "nseLow52": 52.22,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2332,7 +2332,7 @@
   },
   {
     "ticker": "GOKEX",
-    "nseHigh52": 900.05,
+    "nseHigh52": 894.7,
     "nseLow52": 531.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2444,7 +2444,7 @@
   },
   {
     "ticker": "NCC",
-    "nseHigh52": 172.9,
+    "nseHigh52": 172.35,
     "nseLow52": 113.5,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2465,7 +2465,7 @@
   },
   {
     "ticker": "HGINFRA",
-    "nseHigh52": 870.9,
+    "nseHigh52": 862.4,
     "nseLow52": 373.75,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2508,7 +2508,7 @@
   {
     "ticker": "RAJESHEXPO",
     "nseHigh52": 237.88,
-    "nseLow52": 42.05,
+    "nseLow52": 40.7,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2605,7 +2605,7 @@
   },
   {
     "ticker": "MAPMYINDIA",
-    "nseHigh52": 1810.0,
+    "nseHigh52": 1752.5,
     "nseLow52": 790.05,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2955,7 +2955,7 @@
   },
   {
     "ticker": "GENSOL",
-    "nseHigh52": 29.7,
+    "nseHigh52": 29.5,
     "nseLow52": 8.61,
     "high52DiffPct": null,
     "low52DiffPct": null

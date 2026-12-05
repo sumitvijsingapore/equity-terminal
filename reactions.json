@@ -22,7 +22,7 @@
         "date": "2026-10-05",
         "priceAtFiling": 264.14,
         "reaction1d": 0.35,
-        "forward60d": null,
+        "forward60d": 9.62,
         "forward90d": null
       },
       {
@@ -656,7 +656,7 @@
     "returns": [
       {
         "date": "2026-02-03",
-        "priceAtFiling": 227.88,
+        "priceAtFiling": 227.56,
         "reaction1d": -0.48,
         "forward60d": -4.44,
         "forward90d": 0.82
@@ -1164,42 +1164,42 @@
     "returns": [
       {
         "date": "2026-04-28",
-        "priceAtFiling": 164.47,
+        "priceAtFiling": 163.59,
         "reaction1d": -2.13,
         "forward60d": -1.28,
         "forward90d": -1.45
       },
       {
         "date": "2026-02-04",
-        "priceAtFiling": 189.85,
+        "priceAtFiling": 188.83,
         "reaction1d": -0.13,
         "forward60d": -11.88,
         "forward90d": -15.72
       },
       {
         "date": "2025-10-22",
-        "priceAtFiling": 175.04,
+        "priceAtFiling": 174.1,
         "reaction1d": 4.04,
         "forward60d": 1.67,
         "forward90d": 2.33
       },
       {
         "date": "2025-07-22",
-        "priceAtFiling": 176.62,
+        "priceAtFiling": 175.67,
         "reaction1d": -1.11,
         "forward60d": -9.67,
         "forward90d": -11.3
       },
       {
         "date": "2025-04-23",
-        "priceAtFiling": 164.66,
+        "priceAtFiling": 163.77,
         "reaction1d": 1.98,
         "forward60d": 5.92,
         "forward90d": 7.27
       },
       {
         "date": "2025-01-30",
-        "priceAtFiling": 175.64,
+        "priceAtFiling": 174.69,
         "reaction1d": 1.78,
         "forward60d": -2.0,
         "forward90d": -5.78
@@ -1308,42 +1308,42 @@
     "returns": [
       {
         "date": "2026-05-05",
-        "priceAtFiling": 56.72,
+        "priceAtFiling": 56.55,
         "reaction1d": 3.31,
         "forward60d": 10.63,
         "forward90d": 14.5
       },
       {
         "date": "2026-02-03",
-        "priceAtFiling": 61.17,
+        "priceAtFiling": 60.98,
         "reaction1d": 4.92,
         "forward60d": -3.01,
         "forward90d": -1.07
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 47.17,
+        "priceAtFiling": 47.03,
         "reaction1d": 2.22,
         "forward60d": 13.17,
         "forward90d": 19.0
       },
       {
         "date": "2025-08-05",
-        "priceAtFiling": 53.35,
+        "priceAtFiling": 53.19,
         "reaction1d": -3.22,
         "forward60d": -8.25,
         "forward90d": -12.91
       },
       {
         "date": "2025-05-06",
-        "priceAtFiling": 50.58,
+        "priceAtFiling": 50.43,
         "reaction1d": -1.97,
         "forward60d": 13.45,
         "forward90d": 11.89
       },
       {
         "date": "2025-02-04",
-        "priceAtFiling": 50.55,
+        "priceAtFiling": 50.4,
         "reaction1d": -1.25,
         "forward60d": -8.66,
         "forward90d": 0.4
@@ -1356,28 +1356,28 @@
     "returns": [
       {
         "date": "2026-10-14",
-        "priceAtFiling": 51.39,
+        "priceAtFiling": 51.04,
         "reaction1d": 0.6,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-07-14",
-        "priceAtFiling": 60.31,
+        "priceAtFiling": 59.91,
         "reaction1d": 1.6,
         "forward60d": -1.4,
         "forward90d": -9.5
       },
       {
         "date": "2026-04-15",
-        "priceAtFiling": 53.76,
+        "priceAtFiling": 53.4,
         "reaction1d": -1.49,
         "forward60d": 3.39,
         "forward90d": 12.18
       },
       {
         "date": "2026-01-14",
-        "priceAtFiling": 51.65,
+        "priceAtFiling": 51.3,
         "reaction1d": 0.21,
         "forward60d": -9.82,
         "forward90d": 2.23
@@ -1566,63 +1566,13 @@
         "reaction1d": 0.44,
         "forward60d": -8.88,
         "forward90d": -8.06
-      },
-      {
-        "date": "2024-11-26",
-        "priceAtFiling": 81.29,
-        "reaction1d": 0.0,
-        "forward60d": -4.27,
-        "forward90d": -0.39
       }
     ]
   },
   {
     "ticker": "TECH",
     "sector": "Healthcare",
-    "returns": [
-      {
-        "date": "2026-05-06",
-        "priceAtFiling": 47.22,
-        "reaction1d": 7.38,
-        "forward60d": 49.87,
-        "forward90d": 52.34
-      },
-      {
-        "date": "2026-02-04",
-        "priceAtFiling": 68.3,
-        "reaction1d": -4.09,
-        "forward60d": -21.55,
-        "forward90d": -17.35
-      },
-      {
-        "date": "2025-11-05",
-        "priceAtFiling": 59.54,
-        "reaction1d": -2.94,
-        "forward60d": 5.3,
-        "forward90d": 7.97
-      },
-      {
-        "date": "2025-08-06",
-        "priceAtFiling": 49.46,
-        "reaction1d": 0.56,
-        "forward60d": 24.35,
-        "forward90d": 22.7
-      },
-      {
-        "date": "2025-05-07",
-        "priceAtFiling": 48.27,
-        "reaction1d": 2.11,
-        "forward60d": 5.9,
-        "forward90d": 12.26
-      },
-      {
-        "date": "2025-02-05",
-        "priceAtFiling": 74.42,
-        "reaction1d": -0.32,
-        "forward60d": -30.4,
-        "forward90d": -36.51
-      }
-    ]
+    "returns": []
   },
   {
     "ticker": "BIIB",
@@ -1784,42 +1734,42 @@
     "returns": [
       {
         "date": "2026-05-06",
-        "priceAtFiling": 59.11,
+        "priceAtFiling": 58.91,
         "reaction1d": -2.07,
         "forward60d": 11.2,
         "forward90d": 6.36
       },
       {
         "date": "2026-02-11",
-        "priceAtFiling": 65.57,
+        "priceAtFiling": 65.35,
         "reaction1d": 0.68,
         "forward60d": -18.73,
         "forward90d": -3.28
       },
       {
         "date": "2025-10-30",
-        "priceAtFiling": 43.62,
+        "priceAtFiling": 43.47,
         "reaction1d": -2.67,
         "forward60d": 4.15,
         "forward90d": 9.81
       },
       {
         "date": "2025-07-31",
-        "priceAtFiling": 36.22,
+        "priceAtFiling": 36.1,
         "reaction1d": 1.96,
         "forward60d": 19.55,
         "forward90d": 16.85
       },
       {
         "date": "2025-05-07",
-        "priceAtFiling": 29.7,
+        "priceAtFiling": 29.6,
         "reaction1d": 2.84,
         "forward60d": 15.44,
         "forward90d": 25.52
       },
       {
         "date": "2025-02-06",
-        "priceAtFiling": 29.55,
+        "priceAtFiling": 29.45,
         "reaction1d": -0.73,
         "forward60d": -14.4,
         "forward90d": 0.5
@@ -2101,42 +2051,42 @@
     "returns": [
       {
         "date": "2026-04-29",
-        "priceAtFiling": 185.0,
+        "priceAtFiling": 184.19,
         "reaction1d": -2.48,
         "forward60d": -0.56,
         "forward90d": -8.86
       },
       {
         "date": "2026-01-28",
-        "priceAtFiling": 182.24,
+        "priceAtFiling": 181.45,
         "reaction1d": 5.12,
         "forward60d": -11.83,
         "forward90d": 2.35
       },
       {
         "date": "2025-10-29",
-        "priceAtFiling": 127.44,
+        "priceAtFiling": 126.89,
         "reaction1d": 19.71,
         "forward60d": 27.22,
         "forward90d": 40.02
       },
       {
         "date": "2025-07-30",
-        "priceAtFiling": 95.72,
+        "priceAtFiling": 95.3,
         "reaction1d": 18.1,
         "forward60d": 35.7,
         "forward90d": 31.79
       },
       {
         "date": "2025-04-30",
-        "priceAtFiling": 86.89,
+        "priceAtFiling": 86.51,
         "reaction1d": 1.19,
         "forward60d": 8.25,
         "forward90d": 12.58
       },
       {
         "date": "2025-01-29",
-        "priceAtFiling": 104.44,
+        "priceAtFiling": 103.99,
         "reaction1d": -6.94,
         "forward60d": -4.52,
         "forward90d": -17.64
@@ -2366,42 +2316,42 @@
     "returns": [
       {
         "date": "2026-05-01",
-        "priceAtFiling": 325.37,
+        "priceAtFiling": 324.58,
         "reaction1d": 3.65,
         "forward60d": -25.62,
         "forward90d": -9.12
       },
       {
         "date": "2026-02-06",
-        "priceAtFiling": 271.36,
+        "priceAtFiling": 270.7,
         "reaction1d": 2.75,
         "forward60d": 8.42,
         "forward90d": 24.19
       },
       {
         "date": "2025-10-31",
-        "priceAtFiling": 243.85,
+        "priceAtFiling": 243.25,
         "reaction1d": 0.52,
         "forward60d": 3.62,
         "forward90d": 8.09
       },
       {
         "date": "2025-08-01",
-        "priceAtFiling": 245.98,
+        "priceAtFiling": 245.38,
         "reaction1d": 1.24,
         "forward60d": -1.03,
         "forward90d": -4.43
       },
       {
         "date": "2025-05-02",
-        "priceAtFiling": 224.11,
+        "priceAtFiling": 223.56,
         "reaction1d": 2.33,
         "forward60d": 2.76,
         "forward90d": 6.77
       },
       {
         "date": "2025-02-07",
-        "priceAtFiling": 208.41,
+        "priceAtFiling": 207.9,
         "reaction1d": -0.69,
         "forward60d": -1.14,
         "forward90d": 8.36
@@ -2876,42 +2826,42 @@
     "returns": [
       {
         "date": "2026-04-30",
-        "priceAtFiling": 287.31,
+        "priceAtFiling": 285.65,
         "reaction1d": -2.64,
         "forward60d": -3.52,
         "forward90d": 2.62
       },
       {
         "date": "2026-02-05",
-        "priceAtFiling": 279.79,
+        "priceAtFiling": 278.17,
         "reaction1d": 2.64,
         "forward60d": -2.57,
         "forward90d": -0.35
       },
       {
         "date": "2025-10-30",
-        "priceAtFiling": 241.62,
+        "priceAtFiling": 240.23,
         "reaction1d": -1.09,
         "forward60d": 12.33,
         "forward90d": 10.85
       },
       {
         "date": "2025-07-31",
-        "priceAtFiling": 260.14,
+        "priceAtFiling": 258.64,
         "reaction1d": -1.93,
         "forward60d": 7.74,
         "forward90d": 12.44
       },
       {
         "date": "2025-05-02",
-        "priceAtFiling": 324.13,
+        "priceAtFiling": 322.25,
         "reaction1d": -0.52,
         "forward60d": 0.37,
         "forward90d": -19.74
       },
       {
         "date": "2025-01-30",
-        "priceAtFiling": 272.66,
+        "priceAtFiling": 271.08,
         "reaction1d": 3.97,
         "forward60d": 16.83,
         "forward90d": 20.75
@@ -2938,7 +2888,7 @@
         "date": "2025-12-18",
         "priceAtFiling": 188.02,
         "reaction1d": -1.22,
-        "forward60d": 2.89,
+        "forward60d": 2.88,
         "forward90d": -2.12
       },
       {
@@ -3216,7 +3166,7 @@
         "date": "2026-09-30",
         "priceAtFiling": 13.29,
         "reaction1d": -1.79,
-        "forward60d": null,
+        "forward60d": 11.32,
         "forward90d": null
       },
       {
@@ -3569,13 +3519,6 @@
         "reaction1d": -6.34,
         "forward60d": 13.66,
         "forward90d": 22.81
-      },
-      {
-        "date": "2024-11-26",
-        "priceAtFiling": 86.49,
-        "reaction1d": 0.0,
-        "forward60d": 8.03,
-        "forward90d": 13.22
       }
     ]
   },
@@ -3869,7 +3812,7 @@
       {
         "date": "2025-11-26",
         "priceAtFiling": 464.57,
-        "reaction1d": -1.15,
+        "reaction1d": -1.14,
         "forward60d": 10.31,
         "forward90d": 37.65
       },
@@ -4168,10 +4111,10 @@
       },
       {
         "date": "2024-12-04",
-        "priceAtFiling": 73.83,
-        "reaction1d": -1.72,
-        "forward60d": -2.98,
-        "forward90d": -9.68
+        "priceAtFiling": 72.56,
+        "reaction1d": 0.0,
+        "forward60d": -1.28,
+        "forward90d": -8.1
       }
     ]
   },
@@ -4181,42 +4124,42 @@
     "returns": [
       {
         "date": "2026-05-01",
-        "priceAtFiling": 62.67,
+        "priceAtFiling": 62.07,
         "reaction1d": -1.55,
         "forward60d": 7.87,
         "forward90d": 10.15
       },
       {
         "date": "2026-02-23",
-        "priceAtFiling": 62.29,
+        "priceAtFiling": 61.7,
         "reaction1d": -0.76,
         "forward60d": -1.53,
         "forward90d": 5.86
       },
       {
         "date": "2025-10-31",
-        "priceAtFiling": 56.28,
+        "priceAtFiling": 55.75,
         "reaction1d": -0.34,
         "forward60d": 1.77,
         "forward90d": 4.82
       },
       {
         "date": "2025-08-01",
-        "priceAtFiling": 57.28,
+        "priceAtFiling": 56.73,
         "reaction1d": 1.19,
         "forward60d": 2.42,
         "forward90d": -0.34
       },
       {
         "date": "2025-05-01",
-        "priceAtFiling": 51.36,
+        "priceAtFiling": 50.87,
         "reaction1d": 0.31,
         "forward60d": 4.33,
         "forward90d": 7.52
       },
       {
         "date": "2025-02-12",
-        "priceAtFiling": 51.78,
+        "priceAtFiling": 51.28,
         "reaction1d": 1.39,
         "forward60d": -2.11,
         "forward90d": -2.64
@@ -4500,7 +4443,7 @@
     "returns": [
       {
         "date": "2025-10-21",
-        "priceAtFiling": 342.93,
+        "priceAtFiling": 341.41,
         "reaction1d": -1.3,
         "forward60d": -1.06,
         "forward90d": 5.49
@@ -4816,42 +4759,42 @@
     "returns": [
       {
         "date": "2026-05-06",
-        "priceAtFiling": 44.18,
+        "priceAtFiling": 43.78,
         "reaction1d": -1.35,
         "forward60d": 5.49,
         "forward90d": 2.78
       },
       {
         "date": "2026-02-12",
-        "priceAtFiling": 46.27,
+        "priceAtFiling": 45.85,
         "reaction1d": 1.96,
         "forward60d": 2.13,
         "forward90d": -6.1
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 44.74,
+        "priceAtFiling": 44.33,
         "reaction1d": -0.5,
         "forward60d": -5.3,
         "forward90d": -4.5
       },
       {
         "date": "2025-07-31",
-        "priceAtFiling": 42.97,
+        "priceAtFiling": 42.58,
         "reaction1d": -0.6,
         "forward60d": -0.61,
         "forward90d": 5.96
       },
       {
         "date": "2025-05-01",
-        "priceAtFiling": 44.16,
+        "priceAtFiling": 43.76,
         "reaction1d": -0.26,
         "forward60d": -5.99,
         "forward90d": -4.17
       },
       {
         "date": "2025-02-12",
-        "priceAtFiling": 40.27,
+        "priceAtFiling": 39.9,
         "reaction1d": 0.19,
         "forward60d": 10.27,
         "forward90d": 2.02
@@ -4869,42 +4812,42 @@
     "returns": [
       {
         "date": "2026-05-05",
-        "priceAtFiling": 152.3,
+        "priceAtFiling": 151.68,
         "reaction1d": -1.2,
         "forward60d": 8.8,
         "forward90d": 12.01
       },
       {
         "date": "2026-02-24",
-        "priceAtFiling": 138.12,
+        "priceAtFiling": 137.56,
         "reaction1d": 2.19,
         "forward60d": 6.68,
         "forward90d": 15.75
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 134.33,
+        "priceAtFiling": 133.78,
         "reaction1d": 1.61,
         "forward60d": 14.35,
         "forward90d": 21.13
       },
       {
         "date": "2025-08-05",
-        "priceAtFiling": 115.11,
+        "priceAtFiling": 114.64,
         "reaction1d": 2.08,
         "forward60d": 6.33,
         "forward90d": 5.29
       },
       {
         "date": "2025-05-06",
-        "priceAtFiling": 104.36,
+        "priceAtFiling": 103.94,
         "reaction1d": 1.7,
         "forward60d": 10.16,
         "forward90d": 10.84
       },
       {
         "date": "2025-02-18",
-        "priceAtFiling": 116.01,
+        "priceAtFiling": 115.54,
         "reaction1d": -1.49,
         "forward60d": -11.22,
         "forward90d": 0.09
@@ -5665,7 +5608,7 @@
     "returns": [
       {
         "date": "2026-02-17",
-        "priceAtFiling": 122.3,
+        "priceAtFiling": 121.25,
         "reaction1d": -3.84,
         "forward60d": -9.64,
         "forward90d": -25.22
@@ -5750,11 +5693,11 @@
   },
   {
     "ticker": "HAL",
-    "sector": "Industrials",
+    "sector": "Energy",
     "returns": [
       {
         "date": "2025-01-22",
-        "priceAtFiling": 27.28,
+        "priceAtFiling": 27.14,
         "reaction1d": -1.79,
         "forward60d": -9.48,
         "forward90d": -26.8
@@ -5767,42 +5710,42 @@
     "returns": [
       {
         "date": "2026-04-23",
-        "priceAtFiling": 138.34,
+        "priceAtFiling": 137.67,
         "reaction1d": -3.7,
         "forward60d": -6.8,
         "forward90d": 1.36
       },
       {
         "date": "2026-01-29",
-        "priceAtFiling": 130.61,
+        "priceAtFiling": 129.97,
         "reaction1d": 2.03,
         "forward60d": 2.0,
         "forward90d": 3.67
       },
       {
         "date": "2025-10-27",
-        "priceAtFiling": 122.77,
+        "priceAtFiling": 122.17,
         "reaction1d": -1.82,
         "forward60d": 11.45,
         "forward90d": 5.08
       },
       {
         "date": "2025-07-28",
-        "priceAtFiling": 118.64,
+        "priceAtFiling": 118.06,
         "reaction1d": 2.8,
         "forward60d": 10.22,
         "forward90d": 3.48
       },
       {
         "date": "2025-04-24",
-        "priceAtFiling": 116.21,
+        "priceAtFiling": 115.65,
         "reaction1d": -0.4,
         "forward60d": 7.3,
         "forward90d": 3.76
       },
       {
         "date": "2025-01-30",
-        "priceAtFiling": 110.87,
+        "priceAtFiling": 110.33,
         "reaction1d": -2.37,
         "forward60d": 8.77,
         "forward90d": 7.83
@@ -6558,7 +6501,7 @@
       {
         "date": "2026-04-30",
         "priceAtFiling": 29.24,
-        "reaction1d": 4.4,
+        "reaction1d": 4.41,
         "forward60d": 27.55,
         "forward90d": 42.26
       },
@@ -6895,42 +6838,42 @@
     "returns": [
       {
         "date": "2026-04-16",
-        "priceAtFiling": 21.25,
+        "priceAtFiling": 21.04,
         "reaction1d": 0.6,
         "forward60d": 4.49,
         "forward90d": 9.66
       },
       {
         "date": "2026-01-20",
-        "priceAtFiling": 20.48,
+        "priceAtFiling": 20.28,
         "reaction1d": 2.84,
         "forward60d": -5.91,
         "forward90d": 6.26
       },
       {
         "date": "2025-10-16",
-        "priceAtFiling": 16.12,
+        "priceAtFiling": 15.95,
         "reaction1d": 1.07,
         "forward60d": 23.29,
         "forward90d": 26.24
       },
       {
         "date": "2025-07-22",
-        "priceAtFiling": 17.78,
+        "priceAtFiling": 17.6,
         "reaction1d": 0.48,
         "forward60d": 1.12,
         "forward90d": -6.11
       },
       {
         "date": "2025-04-17",
-        "priceAtFiling": 13.38,
+        "priceAtFiling": 13.25,
         "reaction1d": -3.36,
         "forward60d": 13.11,
         "forward90d": 27.6
       },
       {
         "date": "2025-01-21",
-        "priceAtFiling": 16.34,
+        "priceAtFiling": 16.18,
         "reaction1d": -1.93,
         "forward60d": -4.92,
         "forward90d": -20.87
@@ -6948,42 +6891,42 @@
     "returns": [
       {
         "date": "2026-04-28",
-        "priceAtFiling": 95.95,
+        "priceAtFiling": 94.83,
         "reaction1d": -2.38,
         "forward60d": 13.19,
         "forward90d": 14.76
       },
       {
         "date": "2026-01-27",
-        "priceAtFiling": 96.9,
+        "priceAtFiling": 95.77,
         "reaction1d": -1.09,
         "forward60d": -3.08,
         "forward90d": -1.17
       },
       {
         "date": "2025-10-30",
-        "priceAtFiling": 114.36,
+        "priceAtFiling": 113.02,
         "reaction1d": -0.42,
         "forward60d": -14.93,
         "forward90d": -16.19
       },
       {
         "date": "2025-08-01",
-        "priceAtFiling": 123.07,
+        "priceAtFiling": 121.63,
         "reaction1d": 1.91,
         "forward60d": -3.88,
         "forward90d": -7.08
       },
       {
         "date": "2025-04-22",
-        "priceAtFiling": 128.71,
+        "priceAtFiling": 127.21,
         "reaction1d": -3.28,
         "forward60d": -4.76,
         "forward90d": -7.26
       },
       {
         "date": "2025-01-28",
-        "priceAtFiling": 119.73,
+        "priceAtFiling": 118.33,
         "reaction1d": 0.18,
         "forward60d": 10.85,
         "forward90d": 2.03
@@ -6996,56 +6939,56 @@
     "returns": [
       {
         "date": "2026-10-29",
-        "priceAtFiling": 24.42,
+        "priceAtFiling": 24.15,
         "reaction1d": 0.41,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-08-04",
-        "priceAtFiling": 24.72,
+        "priceAtFiling": 24.44,
         "reaction1d": -0.56,
         "forward60d": -10.87,
         "forward90d": 1.43
       },
       {
         "date": "2026-04-30",
-        "priceAtFiling": 23.11,
+        "priceAtFiling": 22.86,
         "reaction1d": -1.1,
         "forward60d": 10.46,
         "forward90d": 11.23
       },
       {
         "date": "2026-02-12",
-        "priceAtFiling": 21.58,
+        "priceAtFiling": 21.34,
         "reaction1d": 1.75,
         "forward60d": 5.11,
         "forward90d": 4.56
       },
       {
         "date": "2025-10-30",
-        "priceAtFiling": 20.03,
+        "priceAtFiling": 19.81,
         "reaction1d": -1.57,
         "forward60d": -1.6,
         "forward90d": -1.17
       },
       {
         "date": "2025-07-31",
-        "priceAtFiling": 20.04,
+        "priceAtFiling": 19.82,
         "reaction1d": -2.31,
         "forward60d": 3.2,
         "forward90d": 1.92
       },
       {
         "date": "2025-05-01",
-        "priceAtFiling": 19.54,
+        "priceAtFiling": 19.32,
         "reaction1d": 0.81,
         "forward60d": 1.55,
         "forward90d": 5.81
       },
       {
         "date": "2025-02-07",
-        "priceAtFiling": 20.64,
+        "priceAtFiling": 20.41,
         "reaction1d": -1.12,
         "forward60d": -15.5,
         "forward90d": -6.55
@@ -7116,42 +7059,42 @@
     "returns": [
       {
         "date": "2026-05-06",
-        "priceAtFiling": 22.3,
+        "priceAtFiling": 21.95,
         "reaction1d": 2.47,
         "forward60d": 9.54,
         "forward90d": 17.57
       },
       {
         "date": "2026-02-11",
-        "priceAtFiling": 23.76,
+        "priceAtFiling": 23.39,
         "reaction1d": -2.68,
         "forward60d": -8.78,
         "forward90d": -4.91
       },
       {
         "date": "2025-10-29",
-        "priceAtFiling": 22.82,
+        "priceAtFiling": 22.46,
         "reaction1d": 0.82,
         "forward60d": 1.05,
         "forward90d": -1.25
       },
       {
         "date": "2025-07-30",
-        "priceAtFiling": 26.28,
+        "priceAtFiling": 25.87,
         "reaction1d": -3.62,
         "forward60d": -8.47,
         "forward90d": -9.11
       },
       {
         "date": "2025-04-29",
-        "priceAtFiling": 26.23,
+        "priceAtFiling": 25.82,
         "reaction1d": 0.8,
         "forward60d": -9.22,
         "forward90d": -0.68
       },
       {
         "date": "2025-02-12",
-        "priceAtFiling": 25.68,
+        "priceAtFiling": 25.27,
         "reaction1d": 2.2,
         "forward60d": 5.47,
         "forward90d": -2.35
@@ -7394,56 +7337,56 @@
     "returns": [
       {
         "date": "2026-10-29",
-        "priceAtFiling": 503.15,
+        "priceAtFiling": 501.61,
         "reaction1d": 2.2,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-07-31",
-        "priceAtFiling": 476.81,
+        "priceAtFiling": 475.35,
         "reaction1d": 0.43,
         "forward60d": -0.72,
         "forward90d": 5.52
       },
       {
         "date": "2026-05-01",
-        "priceAtFiling": 504.66,
+        "priceAtFiling": 503.11,
         "reaction1d": -2.83,
         "forward60d": 2.49,
         "forward90d": 0.46
       },
       {
         "date": "2026-02-05",
-        "priceAtFiling": 455.21,
+        "priceAtFiling": 453.82,
         "reaction1d": -2.49,
         "forward60d": 9.02,
         "forward90d": 9.54
       },
       {
         "date": "2025-10-31",
-        "priceAtFiling": 412.7,
+        "priceAtFiling": 411.44,
         "reaction1d": -1.46,
         "forward60d": 2.78,
         "forward90d": 9.17
       },
       {
         "date": "2025-08-01",
-        "priceAtFiling": 451.82,
+        "priceAtFiling": 450.44,
         "reaction1d": 1.74,
         "forward60d": 3.72,
         "forward90d": -6.12
       },
       {
         "date": "2025-05-01",
-        "priceAtFiling": 439.25,
+        "priceAtFiling": 437.9,
         "reaction1d": 1.54,
         "forward60d": 5.05,
         "forward90d": 4.39
       },
       {
         "date": "2025-02-06",
-        "priceAtFiling": 450.13,
+        "priceAtFiling": 448.75,
         "reaction1d": -1.22,
         "forward60d": -7.25,
         "forward90d": -2.07
@@ -7509,42 +7452,42 @@
     "returns": [
       {
         "date": "2026-04-23",
-        "priceAtFiling": 523.11,
+        "priceAtFiling": 520.02,
         "reaction1d": -3.08,
         "forward60d": -6.22,
         "forward90d": -2.28
       },
       {
         "date": "2026-01-29",
-        "priceAtFiling": 611.44,
+        "priceAtFiling": 607.83,
         "reaction1d": 1.88,
         "forward60d": -3.34,
         "forward90d": -17.67
       },
       {
         "date": "2025-10-21",
-        "priceAtFiling": 477.17,
+        "priceAtFiling": 474.36,
         "reaction1d": -0.48,
         "forward60d": -0.46,
         "forward90d": 18.58
       },
       {
         "date": "2025-07-22",
-        "priceAtFiling": 397.49,
+        "priceAtFiling": 395.15,
         "reaction1d": 2.11,
         "forward60d": 17.81,
         "forward90d": 24.07
       },
       {
         "date": "2025-04-22",
-        "priceAtFiling": 444.12,
+        "priceAtFiling": 441.5,
         "reaction1d": 0.32,
         "forward60d": 2.95,
         "forward90d": 0.35
       },
       {
         "date": "2025-01-28",
-        "priceAtFiling": 436.45,
+        "priceAtFiling": 433.87,
         "reaction1d": -0.68,
         "forward60d": -1.63,
         "forward90d": 4.89
@@ -7622,42 +7565,42 @@
     "returns": [
       {
         "date": "2026-10-30",
-        "priceAtFiling": 68.64,
+        "priceAtFiling": 67.82,
         "reaction1d": -2.56,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-07-31",
-        "priceAtFiling": 61.45,
+        "priceAtFiling": 60.71,
         "reaction1d": -2.35,
         "forward60d": -5.31,
         "forward90d": 6.39
       },
       {
         "date": "2026-05-01",
-        "priceAtFiling": 73.46,
+        "priceAtFiling": 72.58,
         "reaction1d": 1.4,
         "forward60d": -29.06,
         "forward90d": -18.56
       },
       {
         "date": "2025-10-31",
-        "priceAtFiling": 43.67,
+        "priceAtFiling": 43.15,
         "reaction1d": -0.32,
         "forward60d": -3.24,
         "forward90d": 10.7
       },
       {
         "date": "2025-08-01",
-        "priceAtFiling": 49.08,
+        "priceAtFiling": 48.5,
         "reaction1d": -4.72,
         "forward60d": -6.01,
         "forward90d": -13.37
       },
       {
         "date": "2025-04-25",
-        "priceAtFiling": 53.29,
+        "priceAtFiling": 52.65,
         "reaction1d": -1.21,
         "forward60d": 0.57,
         "forward90d": 4.66
@@ -7670,42 +7613,42 @@
     "returns": [
       {
         "date": "2026-04-15",
-        "priceAtFiling": 214.21,
+        "priceAtFiling": 212.41,
         "reaction1d": -0.07,
         "forward60d": 4.8,
         "forward90d": 12.18
       },
       {
         "date": "2026-01-16",
-        "priceAtFiling": 208.01,
+        "priceAtFiling": 206.26,
         "reaction1d": -0.27,
         "forward60d": -5.07,
         "forward90d": 2.91
       },
       {
         "date": "2025-10-16",
-        "priceAtFiling": 173.65,
+        "priceAtFiling": 172.19,
         "reaction1d": 1.14,
         "forward60d": 15.51,
         "forward90d": 18.38
       },
       {
         "date": "2025-07-16",
-        "priceAtFiling": 185.76,
+        "priceAtFiling": 184.2,
         "reaction1d": 1.6,
         "forward60d": 2.87,
         "forward90d": -2.12
       },
       {
         "date": "2025-04-14",
-        "priceAtFiling": 151.81,
+        "priceAtFiling": 150.53,
         "reaction1d": 0.69,
         "forward60d": 13.16,
         "forward90d": 29.06
       },
       {
         "date": "2025-01-16",
-        "priceAtFiling": 186.5,
+        "priceAtFiling": 184.93,
         "reaction1d": 0.34,
         "forward60d": -9.91,
         "forward90d": -18.4
@@ -7826,63 +7769,63 @@
     "returns": [
       {
         "date": "2026-11-04",
-        "priceAtFiling": 556.56,
+        "priceAtFiling": 555.7,
         "reaction1d": -5.16,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-07-30",
-        "priceAtFiling": 539.13,
+        "priceAtFiling": 538.29,
         "reaction1d": -2.75,
         "forward60d": -8.97,
         "forward90d": -5.4
       },
       {
         "date": "2026-04-30",
-        "priceAtFiling": 617.19,
+        "priceAtFiling": 616.23,
         "reaction1d": -0.74,
         "forward60d": -5.98,
         "forward90d": -7.85
       },
       {
         "date": "2026-02-11",
-        "priceAtFiling": 658.83,
+        "priceAtFiling": 657.81,
         "reaction1d": -0.24,
         "forward60d": -3.87,
         "forward90d": -12.06
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 621.76,
+        "priceAtFiling": 620.8,
         "reaction1d": -2.34,
         "forward60d": 2.81,
         "forward90d": 4.79
       },
       {
         "date": "2025-08-07",
-        "priceAtFiling": 596.14,
+        "priceAtFiling": 595.22,
         "reaction1d": 1.77,
         "forward60d": 6.11,
         "forward90d": 1.85
       },
       {
         "date": "2025-08-04",
-        "priceAtFiling": 598.14,
+        "priceAtFiling": 597.22,
         "reaction1d": 0.86,
         "forward60d": 5.53,
         "forward90d": 2.96
       },
       {
         "date": "2025-04-30",
-        "priceAtFiling": 519.6,
+        "priceAtFiling": 518.79,
         "reaction1d": -0.21,
         "forward60d": 4.92,
         "forward90d": 10.84
       },
       {
         "date": "2025-02-12",
-        "priceAtFiling": 511.98,
+        "priceAtFiling": 511.19,
         "reaction1d": 2.81,
         "forward60d": -2.59,
         "forward90d": 5.34
@@ -7958,7 +7901,7 @@
     "returns": [
       {
         "date": "2025-09-18",
-        "priceAtFiling": 687.42,
+        "priceAtFiling": 686.82,
         "reaction1d": 1.19,
         "forward60d": 23.92,
         "forward90d": 16.97
@@ -8354,42 +8297,42 @@
     "returns": [
       {
         "date": "2026-04-30",
-        "priceAtFiling": 41.75,
+        "priceAtFiling": 41.24,
         "reaction1d": -1.4,
         "forward60d": -5.88,
         "forward90d": 1.24
       },
       {
         "date": "2026-02-18",
-        "priceAtFiling": 49.13,
+        "priceAtFiling": 48.54,
         "reaction1d": -4.86,
         "forward60d": -11.95,
         "forward90d": -16.6
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 41.79,
+        "priceAtFiling": 41.28,
         "reaction1d": 3.46,
         "forward60d": 7.15,
         "forward90d": 12.06
       },
       {
         "date": "2025-08-05",
-        "priceAtFiling": 46.65,
+        "priceAtFiling": 46.09,
         "reaction1d": 2.01,
         "forward60d": -6.37,
         "forward90d": -11.36
       },
       {
         "date": "2025-05-08",
-        "priceAtFiling": 50.96,
+        "priceAtFiling": 50.35,
         "reaction1d": 0.68,
         "forward60d": -8.87,
         "forward90d": -6.62
       },
       {
         "date": "2025-02-13",
-        "priceAtFiling": 54.57,
+        "priceAtFiling": 53.9,
         "reaction1d": 3.11,
         "forward60d": 4.41,
         "forward90d": -4.49
@@ -8470,35 +8413,35 @@
     "returns": [
       {
         "date": "2026-05-11",
-        "priceAtFiling": 21.39,
+        "priceAtFiling": 21.17,
         "reaction1d": 2.75,
         "forward60d": -0.28,
         "forward90d": 8.8
       },
       {
         "date": "2026-02-24",
-        "priceAtFiling": 27.73,
+        "priceAtFiling": 27.45,
         "reaction1d": -5.3,
         "forward60d": -17.81,
         "forward90d": -19.12
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 25.61,
+        "priceAtFiling": 25.35,
         "reaction1d": -1.24,
         "forward60d": -5.47,
         "forward90d": 3.65
       },
       {
         "date": "2025-08-05",
-        "priceAtFiling": 34.18,
+        "priceAtFiling": 33.84,
         "reaction1d": -13.31,
         "forward60d": -0.28,
         "forward90d": -23.08
       },
       {
         "date": "2025-02-27",
-        "priceAtFiling": 23.68,
+        "priceAtFiling": 23.44,
         "reaction1d": -4.66,
         "forward60d": 18.82,
         "forward90d": 44.92
@@ -8521,42 +8464,42 @@
     "returns": [
       {
         "date": "2026-04-23",
-        "priceAtFiling": 86.44,
+        "priceAtFiling": 86.2,
         "reaction1d": 3.29,
         "forward60d": -4.75,
         "forward90d": 4.81
       },
       {
         "date": "2026-01-29",
-        "priceAtFiling": 97.1,
+        "priceAtFiling": 96.83,
         "reaction1d": -1.22,
         "forward60d": -14.58,
         "forward90d": -6.66
       },
       {
         "date": "2025-10-21",
-        "priceAtFiling": 89.15,
+        "priceAtFiling": 88.91,
         "reaction1d": -3.22,
         "forward60d": 8.22,
         "forward90d": 8.16
       },
       {
         "date": "2025-07-24",
-        "priceAtFiling": 92.02,
+        "priceAtFiling": 91.77,
         "reaction1d": 1.43,
         "forward60d": -3.55,
         "forward90d": -6.24
       },
       {
         "date": "2025-04-24",
-        "priceAtFiling": 73.33,
+        "priceAtFiling": 73.13,
         "reaction1d": 0.83,
         "forward60d": 16.4,
         "forward90d": 18.48
       },
       {
         "date": "2025-01-29",
-        "priceAtFiling": 79.92,
+        "priceAtFiling": 79.7,
         "reaction1d": 0.67,
         "forward60d": -6.87,
         "forward90d": -6.77
@@ -8802,42 +8745,42 @@
     "returns": [
       {
         "date": "2026-04-21",
-        "priceAtFiling": 170.14,
+        "priceAtFiling": 169.26,
         "reaction1d": -2.28,
         "forward60d": 2.7,
         "forward90d": 6.92
       },
       {
         "date": "2026-01-22",
-        "priceAtFiling": 150.85,
+        "priceAtFiling": 150.07,
         "reaction1d": -2.93,
         "forward60d": -9.93,
         "forward90d": 10.22
       },
       {
         "date": "2025-10-22",
-        "priceAtFiling": 122.88,
+        "priceAtFiling": 122.24,
         "reaction1d": -0.59,
         "forward60d": 12.45,
         "forward90d": 14.89
       },
       {
         "date": "2025-07-23",
-        "priceAtFiling": 120.9,
+        "priceAtFiling": 120.28,
         "reaction1d": 3.65,
         "forward60d": 6.74,
         "forward90d": 4.1
       },
       {
         "date": "2025-04-22",
-        "priceAtFiling": 86.35,
+        "priceAtFiling": 85.91,
         "reaction1d": 1.39,
         "forward60d": 36.15,
         "forward90d": 41.54
       },
       {
         "date": "2025-01-23",
-        "priceAtFiling": 105.03,
+        "priceAtFiling": 104.49,
         "reaction1d": 1.26,
         "forward60d": -6.67,
         "forward90d": -16.64
@@ -9138,42 +9081,42 @@
     "returns": [
       {
         "date": "2026-04-29",
-        "priceAtFiling": 208.76,
+        "priceAtFiling": 208.43,
         "reaction1d": 1.47,
         "forward60d": 5.07,
         "forward90d": 8.22
       },
       {
         "date": "2026-02-04",
-        "priceAtFiling": 207.66,
+        "priceAtFiling": 207.33,
         "reaction1d": -3.07,
         "forward60d": -2.91,
         "forward90d": -5.84
       },
       {
         "date": "2025-10-29",
-        "priceAtFiling": 135.29,
+        "priceAtFiling": 135.07,
         "reaction1d": 0.82,
         "forward60d": 17.44,
         "forward90d": 28.4
       },
       {
         "date": "2025-07-30",
-        "priceAtFiling": 145.28,
+        "priceAtFiling": 145.05,
         "reaction1d": 1.9,
         "forward60d": -3.52,
         "forward90d": -6.91
       },
       {
         "date": "2025-04-23",
-        "priceAtFiling": 151.74,
+        "priceAtFiling": 151.5,
         "reaction1d": 3.7,
         "forward60d": 5.49,
         "forward90d": 9.1
       },
       {
         "date": "2025-02-05",
-        "priceAtFiling": 191.46,
+        "priceAtFiling": 191.15,
         "reaction1d": 1.15,
         "forward60d": -21.69,
         "forward90d": -20.68
@@ -9790,42 +9733,42 @@
     "returns": [
       {
         "date": "2026-04-23",
-        "priceAtFiling": 95.51,
+        "priceAtFiling": 94.77,
         "reaction1d": 2.41,
         "forward60d": 15.58,
         "forward90d": 12.49
       },
       {
         "date": "2026-02-09",
-        "priceAtFiling": 93.61,
+        "priceAtFiling": 92.89,
         "reaction1d": -2.39,
         "forward60d": -3.44,
         "forward90d": 5.38
       },
       {
         "date": "2025-10-27",
-        "priceAtFiling": 76.92,
+        "priceAtFiling": 76.32,
         "reaction1d": 3.31,
         "forward60d": 13.39,
         "forward90d": 17.98
       },
       {
         "date": "2025-07-28",
-        "priceAtFiling": 76.96,
+        "priceAtFiling": 76.36,
         "reaction1d": -0.25,
         "forward60d": 3.78,
         "forward90d": -0.05
       },
       {
         "date": "2025-04-24",
-        "priceAtFiling": 71.1,
+        "priceAtFiling": 70.55,
         "reaction1d": -2.05,
         "forward60d": 4.12,
         "forward90d": 8.9
       },
       {
         "date": "2025-02-06",
-        "priceAtFiling": 75.15,
+        "priceAtFiling": 74.57,
         "reaction1d": 2.91,
         "forward60d": -9.62,
         "forward90d": -2.18
@@ -10158,7 +10101,7 @@
       },
       {
         "date": "2025-07-31",
-        "priceAtFiling": 405.72,
+        "priceAtFiling": 405.71,
         "reaction1d": -2.7,
         "forward60d": 0.73,
         "forward90d": 10.51
@@ -10185,42 +10128,42 @@
     "returns": [
       {
         "date": "2026-04-29",
-        "priceAtFiling": 154.58,
+        "priceAtFiling": 153.73,
         "reaction1d": 15.12,
         "forward60d": 21.42,
         "forward90d": 4.8
       },
       {
         "date": "2026-02-04",
-        "priceAtFiling": 146.6,
+        "priceAtFiling": 145.79,
         "reaction1d": -8.46,
         "forward60d": -15.01,
         "forward90d": 26.1
       },
       {
         "date": "2025-11-05",
-        "priceAtFiling": 176.05,
+        "priceAtFiling": 175.08,
         "reaction1d": -3.63,
         "forward60d": -1.4,
         "forward90d": -17.69
       },
       {
         "date": "2025-07-30",
-        "priceAtFiling": 154.93,
+        "priceAtFiling": 154.08,
         "reaction1d": -7.73,
         "forward60d": 4.51,
         "forward90d": 14.46
       },
       {
         "date": "2025-04-30",
-        "priceAtFiling": 143.74,
+        "priceAtFiling": 142.95,
         "reaction1d": -8.92,
         "forward60d": 7.92,
         "forward90d": 9.83
       },
       {
         "date": "2025-02-05",
-        "priceAtFiling": 169.36,
+        "priceAtFiling": 168.43,
         "reaction1d": -3.72,
         "forward60d": -25.84,
         "forward90d": -20.02
@@ -10639,42 +10582,42 @@
     "returns": [
       {
         "date": "2026-04-24",
-        "priceAtFiling": 55.57,
+        "priceAtFiling": 55.24,
         "reaction1d": -1.64,
         "forward60d": -14.44,
         "forward90d": -15.46
       },
       {
         "date": "2026-01-23",
-        "priceAtFiling": 48.36,
+        "priceAtFiling": 48.07,
         "reaction1d": 1.12,
         "forward60d": 3.37,
         "forward90d": 12.03
       },
       {
         "date": "2025-10-17",
-        "priceAtFiling": 31.85,
+        "priceAtFiling": 31.66,
         "reaction1d": 2.45,
         "forward60d": 16.17,
         "forward90d": 43.85
       },
       {
         "date": "2025-07-18",
-        "priceAtFiling": 32.27,
+        "priceAtFiling": 32.07,
         "reaction1d": 0.66,
         "forward60d": 6.61,
         "forward90d": -0.41
       },
       {
         "date": "2025-04-25",
-        "priceAtFiling": 33.15,
+        "priceAtFiling": 32.95,
         "reaction1d": -1.22,
         "forward60d": -2.14,
         "forward90d": 2.95
       },
       {
         "date": "2025-01-17",
-        "priceAtFiling": 41.56,
+        "priceAtFiling": 41.31,
         "reaction1d": 0.37,
         "forward60d": -4.96,
         "forward90d": -18.87
@@ -10911,49 +10854,49 @@
     "returns": [
       {
         "date": "2026-04-29",
-        "priceAtFiling": 74.44,
+        "priceAtFiling": 73.87,
         "reaction1d": 2.99,
         "forward60d": 24.72,
         "forward90d": 25.44
       },
       {
         "date": "2026-02-04",
-        "priceAtFiling": 82.1,
+        "priceAtFiling": 81.48,
         "reaction1d": 1.11,
         "forward60d": -18.78,
         "forward90d": -7.46
       },
       {
         "date": "2025-11-04",
-        "priceAtFiling": 63.89,
+        "priceAtFiling": 63.4,
         "reaction1d": 4.49,
         "forward60d": 17.24,
         "forward90d": 20.19
       },
       {
         "date": "2025-07-29",
-        "priceAtFiling": 65.05,
+        "priceAtFiling": 64.56,
         "reaction1d": -1.22,
         "forward60d": 8.93,
         "forward90d": 6.24
       },
       {
         "date": "2025-06-30",
-        "priceAtFiling": 64.24,
+        "priceAtFiling": 63.75,
         "reaction1d": 3.93,
         "forward60d": 9.65,
         "forward90d": 10.31
       },
       {
         "date": "2025-04-30",
-        "priceAtFiling": 56.18,
+        "priceAtFiling": 55.75,
         "reaction1d": -1.8,
         "forward60d": 14.35,
         "forward90d": 15.8
       },
       {
         "date": "2025-02-05",
-        "priceAtFiling": 79.36,
+        "priceAtFiling": 78.75,
         "reaction1d": 0.34,
         "forward60d": -30.09,
         "forward90d": -30.44
@@ -11167,10 +11110,10 @@
       },
       {
         "date": "2024-12-04",
-        "priceAtFiling": 588.0,
-        "reaction1d": -12.37,
-        "forward60d": -11.52,
-        "forward90d": -24.24
+        "priceAtFiling": 515.29,
+        "reaction1d": 0.0,
+        "forward60d": 0.96,
+        "forward90d": -13.55
       }
     ]
   },
@@ -11258,42 +11201,42 @@
     "returns": [
       {
         "date": "2026-05-07",
-        "priceAtFiling": 129.66,
+        "priceAtFiling": 129.2,
         "reaction1d": 2.27,
         "forward60d": 11.79,
         "forward90d": 22.29
       },
       {
         "date": "2026-02-05",
-        "priceAtFiling": 141.86,
+        "priceAtFiling": 141.36,
         "reaction1d": 6.22,
         "forward60d": 0.63,
         "forward90d": 4.22
       },
       {
         "date": "2025-11-06",
-        "priceAtFiling": 97.55,
+        "priceAtFiling": 97.21,
         "reaction1d": 4.93,
         "forward60d": 30.53,
         "forward90d": 31.94
       },
       {
         "date": "2025-08-14",
-        "priceAtFiling": 94.12,
+        "priceAtFiling": 93.79,
         "reaction1d": 5.28,
         "forward60d": 19.65,
         "forward90d": 9.08
       },
       {
         "date": "2025-05-08",
-        "priceAtFiling": 75.93,
+        "priceAtFiling": 75.66,
         "reaction1d": 0.61,
         "forward60d": 19.78,
         "forward90d": 45.28
       },
       {
         "date": "2025-02-06",
-        "priceAtFiling": 80.14,
+        "priceAtFiling": 79.86,
         "reaction1d": -2.21,
         "forward60d": -23.04,
         "forward90d": -8.67
@@ -11919,56 +11862,56 @@
     "returns": [
       {
         "date": "2026-10-22",
-        "priceAtFiling": 298.09,
+        "priceAtFiling": 296.69,
         "reaction1d": -1.75,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-07-23",
-        "priceAtFiling": 302.92,
+        "priceAtFiling": 301.5,
         "reaction1d": 0.98,
         "forward60d": -10.99,
         "forward90d": -4.97
       },
       {
         "date": "2026-04-23",
-        "priceAtFiling": 268.61,
+        "priceAtFiling": 267.35,
         "reaction1d": -0.94,
         "forward60d": -3.69,
         "forward90d": 8.41
       },
       {
         "date": "2026-01-27",
-        "priceAtFiling": 229.08,
+        "priceAtFiling": 228.0,
         "reaction1d": -2.08,
         "forward60d": 3.41,
         "forward90d": 16.24
       },
       {
         "date": "2025-10-23",
-        "priceAtFiling": 215.5,
+        "priceAtFiling": 214.48,
         "reaction1d": -1.56,
         "forward60d": 7.25,
         "forward90d": 4.86
       },
       {
         "date": "2025-07-24",
-        "priceAtFiling": 214.63,
+        "priceAtFiling": 213.62,
         "reaction1d": 1.91,
         "forward60d": 3.06,
         "forward90d": 2.78
       },
       {
         "date": "2025-04-24",
-        "priceAtFiling": 208.43,
+        "priceAtFiling": 207.45,
         "reaction1d": -1.0,
         "forward60d": 5.48,
         "forward90d": 7.87
       },
       {
         "date": "2025-01-23",
-        "priceAtFiling": 238.66,
+        "priceAtFiling": 237.53,
         "reaction1d": 0.29,
         "forward60d": -4.66,
         "forward90d": -10.91
@@ -12101,42 +12044,42 @@
     "returns": [
       {
         "date": "2026-04-28",
-        "priceAtFiling": 162.13,
+        "priceAtFiling": 161.95,
         "reaction1d": 3.34,
         "forward60d": -9.42,
         "forward90d": -1.85
       },
       {
         "date": "2026-02-26",
-        "priceAtFiling": 203.61,
+        "priceAtFiling": 203.39,
         "reaction1d": 0.87,
         "forward60d": -12.06,
         "forward90d": -24.42
       },
       {
         "date": "2025-10-28",
-        "priceAtFiling": 218.37,
+        "priceAtFiling": 218.13,
         "reaction1d": 2.73,
         "forward60d": 3.18,
         "forward90d": -5.95
       },
       {
         "date": "2025-07-29",
-        "priceAtFiling": 161.94,
+        "priceAtFiling": 161.76,
         "reaction1d": 1.61,
         "forward60d": 23.63,
         "forward90d": 31.6
       },
       {
         "date": "2025-04-29",
-        "priceAtFiling": 170.77,
+        "priceAtFiling": 170.58,
         "reaction1d": 3.02,
         "forward60d": 5.5,
         "forward90d": -9.76
       },
       {
         "date": "2025-02-27",
-        "priceAtFiling": 184.64,
+        "priceAtFiling": 184.45,
         "reaction1d": -5.81,
         "forward60d": -6.96,
         "forward90d": 2.44
@@ -12412,42 +12355,42 @@
     "returns": [
       {
         "date": "2026-04-28",
-        "priceAtFiling": 225.37,
+        "priceAtFiling": 224.49,
         "reaction1d": 1.3,
         "forward60d": -1.32,
         "forward90d": 5.09
       },
       {
         "date": "2026-01-28",
-        "priceAtFiling": 228.68,
+        "priceAtFiling": 227.78,
         "reaction1d": -3.66,
         "forward60d": -0.31,
         "forward90d": -1.44
       },
       {
         "date": "2025-10-27",
-        "priceAtFiling": 210.26,
+        "priceAtFiling": 209.44,
         "reaction1d": -4.46,
         "forward60d": 3.83,
         "forward90d": 8.13
       },
       {
         "date": "2025-07-28",
-        "priceAtFiling": 223.32,
+        "priceAtFiling": 222.45,
         "reaction1d": 3.36,
         "forward60d": -3.68,
         "forward90d": -5.85
       },
       {
         "date": "2025-04-28",
-        "priceAtFiling": 223.7,
+        "priceAtFiling": 222.83,
         "reaction1d": -0.12,
         "forward60d": -0.01,
         "forward90d": -0.17
       },
       {
         "date": "2025-01-30",
-        "priceAtFiling": 216.4,
+        "priceAtFiling": 215.56,
         "reaction1d": -0.98,
         "forward60d": 4.47,
         "forward90d": 5.3
@@ -12557,56 +12500,56 @@
     "returns": [
       {
         "date": "2026-10-22",
-        "priceAtFiling": 354.19,
+        "priceAtFiling": 354.0,
         "reaction1d": -2.97,
         "forward60d": null,
         "forward90d": null
       },
       {
         "date": "2026-08-05",
-        "priceAtFiling": 519.0,
+        "priceAtFiling": 518.73,
         "reaction1d": -13.03,
         "forward60d": -14.91,
         "forward90d": -33.07
       },
       {
         "date": "2026-04-30",
-        "priceAtFiling": 434.27,
+        "priceAtFiling": 434.04,
         "reaction1d": -0.69,
         "forward60d": 50.06,
         "forward90d": 6.36
       },
       {
         "date": "2026-01-29",
-        "priceAtFiling": 278.12,
+        "priceAtFiling": 277.97,
         "reaction1d": -10.12,
         "forward60d": -9.56,
         "forward90d": 48.33
       },
       {
         "date": "2025-10-30",
-        "priceAtFiling": 137.87,
+        "priceAtFiling": 137.8,
         "reaction1d": 8.75,
         "forward60d": 30.18,
         "forward90d": 102.65
       },
       {
         "date": "2025-07-30",
-        "priceAtFiling": 71.21,
+        "priceAtFiling": 71.18,
         "reaction1d": 10.16,
         "forward60d": 63.62,
         "forward90d": 75.09
       },
       {
         "date": "2025-04-30",
-        "priceAtFiling": 43.65,
+        "priceAtFiling": 43.62,
         "reaction1d": 0.21,
         "forward60d": 46.17,
         "forward90d": 61.29
       },
       {
         "date": "2025-01-29",
-        "priceAtFiling": 47.24,
+        "priceAtFiling": 47.21,
         "reaction1d": 4.75,
         "forward60d": -14.83,
         "forward90d": -14.43
@@ -12619,42 +12562,42 @@
     "returns": [
       {
         "date": "2026-04-30",
-        "priceAtFiling": 24.09,
+        "priceAtFiling": 23.85,
         "reaction1d": -2.16,
         "forward60d": 1.27,
         "forward90d": 0.57
       },
       {
         "date": "2026-01-29",
-        "priceAtFiling": 25.26,
+        "priceAtFiling": 25.0,
         "reaction1d": -0.58,
         "forward60d": -5.55,
         "forward90d": -5.67
       },
       {
         "date": "2025-10-30",
-        "priceAtFiling": 22.68,
+        "priceAtFiling": 22.45,
         "reaction1d": -2.17,
         "forward60d": 2.24,
         "forward90d": 11.86
       },
       {
         "date": "2025-07-24",
-        "priceAtFiling": 24.58,
+        "priceAtFiling": 24.33,
         "reaction1d": 3.08,
         "forward60d": -4.76,
         "forward90d": -7.31
       },
       {
         "date": "2025-04-24",
-        "priceAtFiling": 24.21,
+        "priceAtFiling": 23.96,
         "reaction1d": -2.71,
         "forward60d": 5.08,
         "forward90d": 2.63
       },
       {
         "date": "2025-01-30",
-        "priceAtFiling": 29.19,
+        "priceAtFiling": 28.89,
         "reaction1d": -1.1,
         "forward60d": -4.76,
         "forward90d": -15.73
