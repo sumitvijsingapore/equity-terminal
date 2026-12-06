@@ -36,7 +36,7 @@
   },
   {
     "ticker": "JIOFIN",
-    "nseHigh52": 307.0,
+    "nseHigh52": 306.0,
     "nseLow52": 202.51,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -141,7 +141,7 @@
   },
   {
     "ticker": "INDIGO",
-    "nseHigh52": 5805.5,
+    "nseHigh52": 5765.0,
     "nseLow52": 3895.2,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -176,7 +176,7 @@
   },
   {
     "ticker": "DIVISLAB",
-    "nseHigh52": 12450.0,
+    "nseHigh52": 12681.0,
     "nseLow52": 5647.5,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -317,7 +317,7 @@
   {
     "ticker": "TORNTPHARM",
     "nseHigh52": 5250.0,
-    "nseLow52": 3688.8,
+    "nseLow52": 3695.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -358,7 +358,7 @@
   },
   {
     "ticker": "NAUKRI",
-    "nseHigh52": 1402.8,
+    "nseHigh52": 1401.0,
     "nseLow52": 908.3,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -393,7 +393,7 @@
   },
   {
     "ticker": "AUROPHARMA",
-    "nseHigh52": 1859.9,
+    "nseHigh52": 1880.0,
     "nseLow52": 1106.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -589,7 +589,7 @@
   },
   {
     "ticker": "NYKAA",
-    "nseHigh52": 368.3,
+    "nseHigh52": 368.85,
     "nseLow52": 232.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -624,9 +624,9 @@
   },
   {
     "ticker": "KAYNES",
-    "nseHigh52": 5458.0,
+    "nseHigh52": 5433.5,
     "nseLow52": 2672.4,
-    "high52DiffPct": null,
+    "high52DiffPct": -16.47,
     "low52DiffPct": null
   },
   {
@@ -680,7 +680,7 @@
   },
   {
     "ticker": "HUDCO",
-    "nseHigh52": 239.05,
+    "nseHigh52": 235.5,
     "nseLow52": 141.81,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -757,9 +757,9 @@
   },
   {
     "ticker": "CYIENT",
-    "nseHigh52": 1277.0,
+    "nseHigh52": 1353.2,
     "nseLow52": 750.3,
-    "high52DiffPct": 5.97,
+    "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
@@ -841,7 +841,7 @@
   },
   {
     "ticker": "HEIDELBERG",
-    "nseHigh52": 183.45,
+    "nseHigh52": 181.7,
     "nseLow52": 114.03,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -890,7 +890,7 @@
   },
   {
     "ticker": "MRF",
-    "nseHigh52": 155695.0,
+    "nseHigh52": 155385.0,
     "nseLow52": 115190.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -932,7 +932,7 @@
   },
   {
     "ticker": "GREAVESCOT",
-    "nseHigh52": 365.0,
+    "nseHigh52": 366.2,
     "nseLow52": 119.99,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1079,7 +1079,7 @@
   },
   {
     "ticker": "JYOTHYLAB",
-    "nseHigh52": 299.9,
+    "nseHigh52": 297.0,
     "nseLow52": 171.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1261,7 +1261,7 @@
   },
   {
     "ticker": "GLENMARK",
-    "nseHigh52": 2930.9,
+    "nseHigh52": 2956.4,
     "nseLow52": 1842.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1276,13 +1276,13 @@
   {
     "ticker": "AJANTPHARM",
     "nseHigh52": 3796.0,
-    "nseLow52": 2530.1,
+    "nseLow52": 2545.8,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "ABBOTINDIA",
-    "nseHigh52": 30000.0,
+    "nseHigh52": 29720.0,
     "nseLow52": 24650.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1317,7 +1317,7 @@
   },
   {
     "ticker": "METROPOLIS",
-    "nseHigh52": 625.0,
+    "nseHigh52": 629.5,
     "nseLow52": 412.25,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1359,14 +1359,14 @@
   },
   {
     "ticker": "SHALBY",
-    "nseHigh52": 208.9,
+    "nseHigh52": 208.79,
     "nseLow52": 110.61,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "POLYMED",
-    "nseHigh52": 1939.9,
+    "nseHigh52": 1928.3,
     "nseLow52": 1182.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1499,7 +1499,7 @@
   },
   {
     "ticker": "CDSL",
-    "nseHigh52": 1607.0,
+    "nseHigh52": 1591.7,
     "nseLow52": 1116.3,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1541,7 +1541,7 @@
   },
   {
     "ticker": "JMFINANCIL",
-    "nseHigh52": 153.5,
+    "nseHigh52": 153.11,
     "nseLow52": 103.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1640,7 +1640,7 @@
   {
     "ticker": "CREDITACC",
     "nseHigh52": 1634.0,
-    "nseLow52": 963.1,
+    "nseLow52": 955.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1689,7 +1689,7 @@
   {
     "ticker": "CSBBANK",
     "nseHigh52": 574.4,
-    "nseLow52": 291.05,
+    "nseLow52": 288.15,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1730,7 +1730,7 @@
   },
   {
     "ticker": "IOB",
-    "nseHigh52": 39.1,
+    "nseHigh52": 38.63,
     "nseLow52": 28.32,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1758,7 +1758,7 @@
   },
   {
     "ticker": "JUBLPHARMA",
-    "nseHigh52": 1118.5,
+    "nseHigh52": 1107.8,
     "nseLow52": 786.05,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2649,7 +2649,7 @@
     "ticker": "INTELLECT",
     "nseHigh52": 1125.8,
     "nseLow52": 478.0,
-    "high52DiffPct": null,
+    "high52DiffPct": -5.05,
     "low52DiffPct": null
   },
   {
@@ -2934,7 +2934,7 @@
   },
   {
     "ticker": "HAL",
-    "nseHigh52": 5488.0,
+    "nseHigh52": 5508.5,
     "nseLow52": 3479.1,
     "high52DiffPct": null,
     "low52DiffPct": null
