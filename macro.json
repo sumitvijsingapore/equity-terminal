@@ -1,69 +1,69 @@
 {
-  "asOf": "2026-12-09 05:23 UTC",
+  "asOf": "2026-12-10 09:24 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
       "unit": "%",
-      "current": 5.0,
-      "chg30d": 2.98,
-      "chg90d": 3.45,
-      "level1yPct": 76.9
+      "current": 4.94,
+      "chg30d": 1.5,
+      "chg90d": -0.14,
+      "level1yPct": 72.5
     },
     "us3m": {
       "label": "US 3-Month Yield",
       "unit": "%",
-      "current": 4.25,
-      "chg30d": 6.18,
-      "chg90d": 11.62,
-      "level1yPct": 100.4
+      "current": 4.24,
+      "chg30d": 5.15,
+      "chg90d": 10.35,
+      "level1yPct": 99.1
     },
     "crude": {
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
-      "current": 82.41,
-      "chg30d": -5.11,
-      "chg90d": -19.58,
-      "level1yPct": 47.1
+      "current": 81.7,
+      "chg30d": -5.04,
+      "chg90d": -18.34,
+      "level1yPct": 45.8
     },
     "usdinr": {
       "label": "USD/INR",
       "unit": "\u20b9",
-      "current": 92.46,
-      "chg30d": -1.53,
-      "chg90d": -2.79,
-      "level1yPct": 40.1
+      "current": 92.79,
+      "chg30d": -1.23,
+      "chg90d": -3.04,
+      "level1yPct": 44.5
     },
     "dxy": {
       "label": "US Dollar Index",
       "unit": "",
-      "current": 104.76,
-      "chg30d": 3.06,
-      "chg90d": 5.72,
-      "level1yPct": 96.8
+      "current": 104.84,
+      "chg30d": 2.56,
+      "chg90d": 5.77,
+      "level1yPct": 97.7
     },
     "vix": {
       "label": "VIX (Volatility Index)",
       "unit": "",
-      "current": 21.83,
-      "chg30d": -14.86,
-      "chg90d": 32.62,
-      "level1yPct": 37.3
+      "current": 21.7,
+      "chg30d": 11.51,
+      "chg90d": 36.99,
+      "level1yPct": 36.7
     },
     "gold": {
       "label": "Gold",
       "unit": "$/oz",
-      "current": 3794.4,
-      "chg30d": -7.78,
-      "chg90d": -13.91,
-      "level1yPct": 15.5
+      "current": 3789.8,
+      "chg30d": -5.96,
+      "chg90d": -14.04,
+      "level1yPct": 15.2
     },
     "copper": {
       "label": "Copper",
       "unit": "$/lb",
-      "current": 5.6,
-      "chg30d": -11.44,
-      "chg90d": -13.34,
-      "level1yPct": 23.0
+      "current": 5.57,
+      "chg30d": -10.44,
+      "chg90d": -13.9,
+      "level1yPct": 19.3
     }
   }
 }
