@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12 11:05 UTC",
+  "asOf": "2026-12-13 09:06 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
@@ -29,8 +29,8 @@
       "label": "USD/INR",
       "unit": "\u20b9",
       "current": 92.42,
-      "chg30d": -1.36,
-      "chg90d": -3.42,
+      "chg30d": -1.72,
+      "chg90d": -2.75,
       "level1yPct": 39.5
     },
     "dxy": {
@@ -60,10 +60,10 @@
     "copper": {
       "label": "Copper",
       "unit": "$/lb",
-      "current": 5.39,
-      "chg30d": -14.11,
-      "chg90d": -16.7,
-      "level1yPct": 7.0
+      "current": 5.46,
+      "chg30d": -12.92,
+      "chg90d": -15.54,
+      "level1yPct": 11.4
     }
   }
 }
