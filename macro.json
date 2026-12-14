@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13 09:06 UTC",
+  "asOf": "2026-12-14 09:31 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
@@ -20,50 +20,50 @@
     "crude": {
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
-      "current": 77.2,
-      "chg30d": -10.78,
-      "chg90d": -22.84,
-      "level1yPct": 38.0
+      "current": 77.95,
+      "chg30d": -11.98,
+      "chg90d": -26.34,
+      "level1yPct": 39.3
     },
     "usdinr": {
       "label": "USD/INR",
       "unit": "\u20b9",
-      "current": 92.42,
-      "chg30d": -1.72,
-      "chg90d": -2.75,
-      "level1yPct": 39.5
+      "current": 92.16,
+      "chg30d": -1.99,
+      "chg90d": -3.84,
+      "level1yPct": 36.0
     },
     "dxy": {
       "label": "US Dollar Index",
       "unit": "",
-      "current": 105.51,
-      "chg30d": 2.53,
-      "chg90d": 6.45,
-      "level1yPct": 98.3
+      "current": 105.72,
+      "chg30d": 2.23,
+      "chg90d": 6.09,
+      "level1yPct": 100.0
     },
     "vix": {
       "label": "VIX (Volatility Index)",
       "unit": "",
-      "current": 23.25,
-      "chg30d": 32.93,
-      "chg90d": 46.78,
-      "level1yPct": 43.6
+      "current": 22.8,
+      "chg30d": 18.13,
+      "chg90d": 32.56,
+      "level1yPct": 41.6
     },
     "gold": {
       "label": "Gold",
       "unit": "$/oz",
-      "current": 3743.7,
-      "chg30d": -6.42,
-      "chg90d": -15.09,
-      "level1yPct": 12.7
+      "current": 3714.1,
+      "chg30d": -4.43,
+      "chg90d": -14.28,
+      "level1yPct": 11.0
     },
     "copper": {
       "label": "Copper",
       "unit": "$/lb",
-      "current": 5.46,
-      "chg30d": -12.92,
-      "chg90d": -15.54,
-      "level1yPct": 11.4
+      "current": 5.4,
+      "chg30d": -11.2,
+      "chg90d": -15.23,
+      "level1yPct": 7.5
     }
   }
 }
