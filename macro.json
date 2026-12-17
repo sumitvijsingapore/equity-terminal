@@ -1,69 +1,69 @@
 {
-  "asOf": "2026-12-16 09:43 UTC",
+  "asOf": "2026-12-17 01:57 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
       "unit": "%",
-      "current": 4.86,
-      "chg30d": -5.72,
-      "chg90d": -2.74,
-      "level1yPct": 66.6
+      "current": 4.89,
+      "chg30d": -4.41,
+      "chg90d": -1.05,
+      "level1yPct": 68.8
     },
     "us3m": {
       "label": "US 3-Month Yield",
       "unit": "%",
-      "current": 4.26,
-      "chg30d": 3.42,
-      "chg90d": 7.65,
-      "level1yPct": 99.6
+      "current": 4.28,
+      "chg30d": 3.64,
+      "chg90d": 7.82,
+      "level1yPct": 100.7
     },
     "crude": {
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
-      "current": 76.16,
-      "chg30d": -11.15,
-      "chg90d": -25.27,
-      "level1yPct": 36.2
+      "current": 79.17,
+      "chg30d": -7.64,
+      "chg90d": -22.31,
+      "level1yPct": 41.4
     },
     "usdinr": {
       "label": "USD/INR",
       "unit": "\u20b9",
       "current": 92.08,
-      "chg30d": -2.29,
-      "chg90d": -4.22,
+      "chg30d": -2.0,
+      "chg90d": -3.88,
       "level1yPct": 34.9
     },
     "dxy": {
       "label": "US Dollar Index",
       "unit": "",
-      "current": 106.24,
-      "chg30d": 2.6,
-      "chg90d": 6.01,
+      "current": 106.5,
+      "chg30d": 2.85,
+      "chg90d": 6.26,
       "level1yPct": 100.0
     },
     "vix": {
       "label": "VIX (Volatility Index)",
       "unit": "",
-      "current": 24.25,
-      "chg30d": 5.85,
-      "chg90d": 57.06,
-      "level1yPct": 48.1
+      "current": 23.77,
+      "chg30d": 3.75,
+      "chg90d": 53.95,
+      "level1yPct": 45.9
     },
     "gold": {
       "label": "Gold",
       "unit": "$/oz",
-      "current": 3680.0,
-      "chg30d": -4.49,
-      "chg90d": -16.36,
-      "level1yPct": 9.1
+      "current": 3685.0,
+      "chg30d": -4.36,
+      "chg90d": -16.24,
+      "level1yPct": 9.4
     },
     "copper": {
       "label": "Copper",
       "unit": "$/lb",
-      "current": 5.3,
-      "chg30d": -11.57,
-      "chg90d": -19.48,
-      "level1yPct": 4.1
+      "current": 5.4,
+      "chg30d": -9.92,
+      "chg90d": -17.98,
+      "level1yPct": 10.5
     }
   }
 }
