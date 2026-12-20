@@ -787,7 +787,7 @@
     "ticker": "ROUTE",
     "nseHigh52": 769.45,
     "nseLow52": 407.1,
-    "high52DiffPct": null,
+    "high52DiffPct": -5.48,
     "low52DiffPct": null
   },
   {
@@ -2670,7 +2670,7 @@
     "ticker": "CENTUM",
     "nseHigh52": 5009.9,
     "nseLow52": 2044.2,
-    "high52DiffPct": null,
+    "high52DiffPct": 5.57,
     "low52DiffPct": null
   },
   {
