@@ -1844,7 +1844,7 @@
     "ticker": "FINEORG",
     "nseHigh52": 6727.0,
     "nseLow52": 3856.0,
-    "high52DiffPct": null,
+    "high52DiffPct": 10.0,
     "low52DiffPct": null
   },
   {
@@ -2369,7 +2369,7 @@
     "ticker": "VIPIND",
     "nseHigh52": 435.0,
     "nseLow52": 219.69,
-    "high52DiffPct": null,
+    "high52DiffPct": -5.77,
     "low52DiffPct": null
   },
   {
