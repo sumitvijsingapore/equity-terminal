@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26 00:39 UTC",
+  "asOf": "2026-12-27 00:14 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
@@ -28,10 +28,10 @@
     "usdinr": {
       "label": "USD/INR",
       "unit": "\u20b9",
-      "current": 92.85,
-      "chg30d": -0.07,
-      "chg90d": -3.44,
-      "level1yPct": 43.3
+      "current": 92.93,
+      "chg30d": 0.75,
+      "chg90d": -3.36,
+      "level1yPct": 44.5
     },
     "dxy": {
       "label": "US Dollar Index",
