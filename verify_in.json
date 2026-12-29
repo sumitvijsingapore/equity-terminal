@@ -44,7 +44,7 @@
   {
     "ticker": "VEDL",
     "nseHigh52": 795.0,
-    "nseLow52": 221.12,
+    "nseLow52": 218.4,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -233,7 +233,7 @@
   {
     "ticker": "TATAPOWER",
     "nseHigh52": 464.9,
-    "nseLow52": 314.6,
+    "nseLow52": 313.5,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -274,8 +274,8 @@
   },
   {
     "ticker": "IRCTC",
-    "nseHigh52": 712.55,
-    "nseLow52": 424.2,
+    "nseHigh52": 711.05,
+    "nseLow52": 420.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -309,7 +309,7 @@
   },
   {
     "ticker": "SRF",
-    "nseHigh52": 3143.0,
+    "nseHigh52": 3115.8,
     "nseLow52": 2178.3,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -366,7 +366,7 @@
   {
     "ticker": "JINDALSTEL",
     "nseHigh52": 1306.2,
-    "nseLow52": 985.4,
+    "nseLow52": 986.4,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -471,7 +471,7 @@
   {
     "ticker": "SUPREMEIND",
     "nseHigh52": 4074.8,
-    "nseLow52": 2872.8,
+    "nseLow52": 2870.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -485,7 +485,7 @@
   {
     "ticker": "SAIL",
     "nseHigh52": 209.7,
-    "nseLow52": 130.6,
+    "nseLow52": 132.9,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -582,7 +582,7 @@
   },
   {
     "ticker": "POLICYBZR",
-    "nseHigh52": 1939.0,
+    "nseHigh52": 1924.9,
     "nseLow52": 916.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -660,7 +660,7 @@
   {
     "ticker": "COCHINSHIP",
     "nseHigh52": 1842.8,
-    "nseLow52": 1058.5,
+    "nseLow52": 1054.3,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -708,7 +708,7 @@
   },
   {
     "ticker": "RAILTEL",
-    "nseHigh52": 391.0,
+    "nseHigh52": 387.7,
     "nseLow52": 220.06,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -785,8 +785,8 @@
   },
   {
     "ticker": "ROUTE",
-    "nseHigh52": 720.0,
-    "nseLow52": 407.1,
+    "nseHigh52": 713.0,
+    "nseLow52": 406.45,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -849,14 +849,14 @@
   {
     "ticker": "ASTRAL",
     "nseHigh52": 1768.7,
-    "nseLow52": 1120.2,
+    "nseLow52": 1118.5,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "FINPIPE",
     "nseHigh52": 200.4,
-    "nseLow52": 130.55,
+    "nseLow52": 128.2,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1065,7 +1065,7 @@
   },
   {
     "ticker": "GODFRYPHLP",
-    "nseHigh52": 2862.0,
+    "nseHigh52": 2845.0,
     "nseLow52": 1595.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1136,7 +1136,7 @@
   {
     "ticker": "ATUL",
     "nseHigh52": 7180.0,
-    "nseLow52": 4811.5,
+    "nseLow52": 4801.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1157,13 +1157,13 @@
   {
     "ticker": "CHAMBLFERT",
     "nseHigh52": 497.8,
-    "nseLow52": 332.7,
+    "nseLow52": 331.75,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "COROMANDEL",
-    "nseHigh52": 2429.9,
+    "nseHigh52": 2409.0,
     "nseLow52": 1651.1,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1499,7 +1499,7 @@
   },
   {
     "ticker": "CDSL",
-    "nseHigh52": 1520.9,
+    "nseHigh52": 1511.0,
     "nseLow52": 1116.3,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1527,7 +1527,7 @@
   },
   {
     "ticker": "KFINTECH",
-    "nseHigh52": 1115.8,
+    "nseHigh52": 1108.0,
     "nseLow52": 784.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1590,7 +1590,7 @@
   },
   {
     "ticker": "CANFINHOME",
-    "nseHigh52": 971.5,
+    "nseHigh52": 964.9,
     "nseLow52": 693.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1633,14 +1633,14 @@
   {
     "ticker": "SPANDANA",
     "nseHigh52": 319.4,
-    "nseLow52": 151.2,
+    "nseLow52": 149.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "CREDITACC",
     "nseHigh52": 1634.0,
-    "nseLow52": 864.3,
+    "nseLow52": 856.05,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1682,7 +1682,7 @@
   {
     "ticker": "KARURVYSYA",
     "nseHigh52": 397.85,
-    "nseLow52": 247.62,
+    "nseLow52": 250.7,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1724,7 +1724,7 @@
   {
     "ticker": "MAHABANK",
     "nseHigh52": 107.56,
-    "nseLow52": 56.89,
+    "nseLow52": 56.93,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1815,13 +1815,13 @@
   {
     "ticker": "BASF",
     "nseHigh52": 4250.0,
-    "nseLow52": 2850.1,
+    "nseLow52": 2826.9,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "CLEAN",
-    "nseHigh52": 908.9,
+    "nseHigh52": 899.5,
     "nseLow52": 604.1,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1842,7 +1842,7 @@
   },
   {
     "ticker": "FINEORG",
-    "nseHigh52": 7400.0,
+    "nseHigh52": 7699.0,
     "nseLow52": 3856.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -1885,7 +1885,7 @@
   {
     "ticker": "TIINDIA",
     "nseHigh52": 3335.2,
-    "nseLow52": 1980.4,
+    "nseLow52": 1976.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -1899,7 +1899,7 @@
   {
     "ticker": "SKFINDIA",
     "nseHigh52": 2007.1,
-    "nseLow52": 1355.0,
+    "nseLow52": 1352.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2046,7 +2046,7 @@
   {
     "ticker": "CENTURYPLY",
     "nseHigh52": 859.0,
-    "nseLow52": 586.9,
+    "nseLow52": 580.4,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2067,7 +2067,7 @@
   {
     "ticker": "INDIACEM",
     "nseHigh52": 485.8,
-    "nseLow52": 250.1,
+    "nseLow52": 247.55,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2206,8 +2206,8 @@
   },
   {
     "ticker": "DBCORP",
-    "nseHigh52": 268.55,
-    "nseLow52": 136.0,
+    "nseHigh52": 266.0,
+    "nseLow52": 135.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2235,7 +2235,7 @@
   {
     "ticker": "ZEEL",
     "nseHigh52": 118.35,
-    "nseLow52": 58.73,
+    "nseLow52": 57.29,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2255,7 +2255,7 @@
   },
   {
     "ticker": "INOXWIND",
-    "nseHigh52": 130.9,
+    "nseHigh52": 129.23,
     "nseLow52": 47.67,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2277,7 +2277,7 @@
   {
     "ticker": "JPPOWER",
     "nseHigh52": 24.5,
-    "nseLow52": 10.74,
+    "nseLow52": 10.72,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2347,29 +2347,29 @@
   {
     "ticker": "RUPA",
     "nseHigh52": 183.2,
-    "nseLow52": 109.12,
+    "nseLow52": 108.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "DOLLAR",
-    "nseHigh52": 368.0,
+    "nseHigh52": 360.65,
     "nseLow52": 220.5,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "SAFARI",
-    "nseHigh52": 2312.7,
+    "nseHigh52": 2239.1,
     "nseLow52": 1155.2,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "VIPIND",
-    "nseHigh52": 435.0,
+    "nseHigh52": 405.0,
     "nseLow52": 215.87,
-    "high52DiffPct": -6.9,
+    "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
@@ -2452,7 +2452,7 @@
   {
     "ticker": "IRB",
     "nseHigh52": 23.95,
-    "nseLow52": 15.56,
+    "nseLow52": 15.43,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2465,14 +2465,14 @@
   },
   {
     "ticker": "HGINFRA",
-    "nseHigh52": 816.5,
+    "nseHigh52": 785.0,
     "nseLow52": 354.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "ASHOKA",
-    "nseHigh52": 176.1,
+    "nseHigh52": 171.98,
     "nseLow52": 95.31,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2486,7 +2486,7 @@
   },
   {
     "ticker": "JSWHL",
-    "nseHigh52": 20765.0,
+    "nseHigh52": 20540.0,
     "nseLow52": 10237.0,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2507,9 +2507,9 @@
   },
   {
     "ticker": "RAJESHEXPO",
-    "nseHigh52": 229.8,
+    "nseHigh52": 202.15,
     "nseLow52": 36.85,
-    "high52DiffPct": -12.03,
+    "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
@@ -2521,14 +2521,14 @@
   },
   {
     "ticker": "TEXRAIL",
-    "nseHigh52": 142.95,
+    "nseHigh52": 142.6,
     "nseLow52": 78.05,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "JWL",
-    "nseHigh52": 358.0,
+    "nseHigh52": 353.8,
     "nseLow52": 169.08,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2570,7 +2570,7 @@
   },
   {
     "ticker": "BLS",
-    "nseHigh52": 326.05,
+    "nseHigh52": 322.95,
     "nseLow52": 203.15,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2598,7 +2598,7 @@
   },
   {
     "ticker": "YATRA",
-    "nseHigh52": 191.0,
+    "nseHigh52": 183.65,
     "nseLow52": 68.01,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2626,14 +2626,14 @@
   },
   {
     "ticker": "HAPPSTMNDS",
-    "nseHigh52": 493.0,
+    "nseHigh52": 481.15,
     "nseLow52": 271.55,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "ZENSARTECH",
-    "nseHigh52": 742.85,
+    "nseHigh52": 739.5,
     "nseLow52": 416.15,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2641,21 +2641,21 @@
   {
     "ticker": "SONATSOFTW",
     "nseHigh52": 374.5,
-    "nseLow52": 207.15,
+    "nseLow52": 205.4,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "INTELLECT",
-    "nseHigh52": 1024.9,
-    "nseLow52": 475.0,
+    "nseHigh52": 1011.7,
+    "nseLow52": 462.35,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
   {
     "ticker": "NEWGEN",
-    "nseHigh52": 854.5,
-    "nseLow52": 366.0,
+    "nseHigh52": 848.15,
+    "nseLow52": 359.15,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2752,7 +2752,7 @@
   },
   {
     "ticker": "ITC",
-    "nseHigh52": 409.5,
+    "nseHigh52": 404.8,
     "nseLow52": 252.8,
     "high52DiffPct": null,
     "low52DiffPct": null
@@ -2837,7 +2837,7 @@
   {
     "ticker": "ONGC",
     "nseHigh52": 307.5,
-    "nseLow52": 214.18,
+    "nseLow52": 213.0,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
@@ -2893,7 +2893,7 @@
   {
     "ticker": "JSWSTEEL",
     "nseHigh52": 1370.0,
-    "nseLow52": 1082.0,
+    "nseLow52": 1089.4,
     "high52DiffPct": null,
     "low52DiffPct": null
   },
