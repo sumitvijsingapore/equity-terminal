@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01 01:58 UTC",
+  "asOf": "2027-01-02 01:41 UTC",
   "series": {
     "us10y": {
       "label": "US 10-Year Treasury Yield",
@@ -20,10 +20,10 @@
     "crude": {
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
-      "current": 80.64,
-      "chg30d": -6.68,
-      "chg90d": -11.49,
-      "level1yPct": 43.3
+      "current": 80.87,
+      "chg30d": -6.41,
+      "chg90d": -11.24,
+      "level1yPct": 43.7
     },
     "usdinr": {
       "label": "USD/INR",
@@ -36,7 +36,7 @@
     "dxy": {
       "label": "US Dollar Index",
       "unit": "",
-      "current": 107.45,
+      "current": 107.44,
       "chg30d": 2.6,
       "chg90d": 5.41,
       "level1yPct": 100.0
@@ -52,18 +52,18 @@
     "gold": {
       "label": "Gold",
       "unit": "$/oz",
-      "current": 3588.9,
-      "chg30d": -1.07,
-      "chg90d": -13.78,
-      "level1yPct": 4.1
+      "current": 3596.7,
+      "chg30d": -0.85,
+      "chg90d": -13.59,
+      "level1yPct": 4.5
     },
     "copper": {
       "label": "Copper",
       "unit": "$/lb",
-      "current": 6.03,
-      "chg30d": 9.48,
-      "chg90d": -7.18,
-      "level1yPct": 51.1
+      "current": 5.98,
+      "chg30d": 8.68,
+      "chg90d": -7.86,
+      "level1yPct": 47.9
     }
   }
 }
